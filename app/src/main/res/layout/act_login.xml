@@ -30,7 +30,7 @@
 
 
     <ImageView
-        android:src="@drawable/ic_thunder"
+        android:src="@drawable/ic_trueno"
         android:id="@+id/ic_thunder"
         android:layout_width="0dp"
         android:layout_height="80dp"
